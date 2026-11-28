@@ -104,7 +104,7 @@ Open your browser at `http://localhost:8501`.
 
 ---
 
-## 🌐 Deploy to the Cloud (Free 1-Click)
+## 🌐 Deploy to Cloud (Free 1-Click)
 
 ### Streamlit Community Cloud
 You can deploy FloraSprout directly from this GitHub repository for free:
